@@ -13,4 +13,4 @@ Themes and extensions for [Bagisto](https://bagisto.com) 2.5.
 - **[Google Sign-In](google-sign-in/)** – Google One Tap and "Continue with Google" sign-in and sign-up.
 - **[Campaign Showcases](campaign-showcases/)** – campaigns and home page showcases for sale and best-selling products (requires the McuShop Theme).
 
-All extensions support the 23 Bagisto languages and work with any currency. To buy an extension, contact the developer through the Bagisto listing.
+All extensions support the 23 Bagisto languages and work with any currency.
