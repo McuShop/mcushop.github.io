@@ -4,7 +4,7 @@
 
 One theme, five complete store designs: **fashion, electronics, cosmetics, home & living and grocery**. Switch between them from the admin panel in one click. Every design has a light and a dark mode.
 
-- Theme version: 1.7.0
+- Theme version: 1.8.0
 - Bagisto: 2.5.x
 - PHP: whatever your Bagisto 2.5 install needs (the theme code itself runs on PHP 8.2+)
 - Languages included: all 23 Bagisto languages, including right-to-left Arabic, Persian and Hebrew.
@@ -33,6 +33,9 @@ One theme, five complete store designs: **fashion, electronics, cosmetics, home 
 - Three-step checkout (Address › Shipping › Payment) on one page.
 - Cart, checkout, My Account, order and return pages designed for each sector.
 - Free-shipping progress bar in the mini cart (threshold and text set in the admin panel).
+- Notifications designed for each sector: "Added to cart" shows the product image, name, options and price with a "Go to cart" button; "Removed from cart" has an "Undo" button that puts the item back with the same options and quantity.
+- Confirmation dialogs (e.g. remove from cart) styled per sector; the mini cart closes by itself when the last item is removed.
+- Notifications sit at the top: right-aligned with the page content on desktop, compact full-width cards under the header on phones (swipe up to dismiss). No duplicate notice for compare, since the compare bar already shows the change.
 - Redesigned sign-in, sign-up and password pages per sector.
 - Optional Distance Sales Agreement and Pre-information Form (required in Turkey, can be switched off elsewhere).
 
