@@ -2,7 +2,7 @@
 
 Customers ask questions on the product page, you answer them in the admin panel, and approved questions are published with their answers.
 
-- Version: 1.0.7
+- Version: 1.0.8
 - Bagisto: 2.5.x
 - Languages included: all 23 Bagisto languages for everything customers see (English, Arabic, Bengali, Catalan, Chinese, Dutch, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Persian, Polish, Portuguese, Romanian, Russian, Sinhala, Spanish, Swahili, Turkish, Ukrainian). Texts Bagisto already has use Bagisto's own translation. Admin screens are in English (and Turkish).
 - Requirements: Bagisto 2.5.x on PHP 8.4 or newer, with the database your Bagisto install already uses. No extra composer package.
