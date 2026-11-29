@@ -1,5 +1,7 @@
 # McuShop Campaign Showcases for Bagisto 2.5 – Installation Guide
 
+**[Buy McuShop Campaign Showcases – $19](https://1164974116393.gumroad.com/l/pncgel)**
+
 Campaign management and home page showcases that put sale and best-selling products forward, all edited from the admin panel.
 
 - Version: 1.0.12

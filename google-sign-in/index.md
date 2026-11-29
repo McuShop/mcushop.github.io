@@ -1,5 +1,7 @@
 # McuShop Google Sign-In for Bagisto 2.5 – Installation Guide
 
+**[Buy McuShop Google Sign-In – $15](https://1164974116393.gumroad.com/l/ucwunl)**
+
 Google One Tap and "Continue with Google" for your Bagisto store.
 
 - Version: 1.0.2

@@ -1,5 +1,7 @@
 # McuShop Verified Buyer Reviews for Bagisto 2.5 – Installation Guide
 
+**[Buy McuShop Verified Buyer Reviews – $12](https://1164974116393.gumroad.com/l/ofwvud)**
+
 Only customers who bought and received a product can review it, and their reviews carry a "Verified purchase" badge.
 
 - Version: 1.0.4

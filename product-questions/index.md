@@ -1,5 +1,7 @@
 # McuShop Product Questions & Answers for Bagisto 2.5 – Installation Guide
 
+**[Buy McuShop Product Questions & Answers – $12](https://1164974116393.gumroad.com/l/rkpmw)**
+
 Customers ask questions on the product page, you answer them in the admin panel, and approved questions are published with their answers.
 
 - Version: 1.0.8
