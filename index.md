@@ -13,4 +13,9 @@ Themes and extensions for [Bagisto](https://bagisto.com) 2.5.
 - **[Google Sign-In](google-sign-in/)** – [Buy – $15](https://1164974116393.gumroad.com/l/ucwunl) – Google One Tap and "Continue with Google" sign-in and sign-up.
 - **[Campaign Showcases](campaign-showcases/)** – [Buy – $19](https://1164974116393.gumroad.com/l/pncgel) – campaigns and home page showcases for sale and best-selling products (requires the McuShop Theme).
 
-All extensions support the 23 Bagisto languages and work with any currency.
+The four extensions above support the 23 Bagisto languages and work with any currency.
+
+## Payment extensions
+
+- **[PayTR Payment](paytr/)** – hosted card checkout, installment options and refunds through PayTR.
+- **[iyzico Payment](iyzico/)** – iyzico Checkout Form, installment options and refunds through iyzico.
