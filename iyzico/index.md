@@ -9,6 +9,11 @@ Accept credit and debit card payments in Bagisto 2.5 through iyzico Checkout For
 - English and Turkish language files.
 - Works with the default Bagisto theme and McuShop Theme.
 
+## Screenshots
+
+- [iyzico at checkout](../assets/iyzico/checkout-preview.png), shown with a sample cart.
+- [iyzico settings in Bagisto](../assets/iyzico/sandbox-settings.png), with Sandbox mode enabled.
+
 ## Features
 
 - 3D Secure checkout with server-side payment confirmation before the order is created.
